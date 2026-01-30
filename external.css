@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(7, 188, 233);
+    color: black;
+    
+}
+
+div{
+    background-color: yellowgreen;
+   text-align:left;
+    padding: 100px;
+font-size:xx-large ;
+word-spacing: 20px;
+
+}
+h2{
+   text-align: center;
+   
+
+}
+P1{
+    color: rgb(197, 5, 5);
+    font-size: x-large  ;
+}
+P2{
+    color:rgb(41, 2, 15);  
+    font-size: x-large;
+}
+img{image-orientation: from-image;
+image-rendering: pixelated;
+margin-bottom: auto;
+}

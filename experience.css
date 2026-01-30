@@ -1,0 +1,77 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Page background */
+body {
+  background: linear-gradient(135deg, #f6b17a, #f08a5d);
+  min-height: 100vh;
+}
+
+/* Main container */
+.experience-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* Header */
+.experience-header {
+  background: #e36414;
+  color: white;
+  text-align: center;
+  padding: 200px;
+}
+
+.experience-header h1 {
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+/* Content section */
+.experience-content {
+  padding: 30px 40px;
+}
+
+.experience-content p {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Highlight text */
+.experience-content span {
+  font-weight: 600;
+  color: #e36414;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .experience-container {
+    width: 100%;
+  }
+
+  .experience-content {
+    padding: 20px;
+  }
+
+  .experience-header h1 {
+    font-size: 26px;
+  }
+
+  .experience-content p {
+    font-size: 16px;
+  }
+  ;
+
+}
+
